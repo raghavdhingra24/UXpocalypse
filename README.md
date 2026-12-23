@@ -14,8 +14,6 @@ SAPDRIVE sells pen drives, SSDs, and a cloud subscription nobody remembers signi
 
 This repository is a sample/demo built for the event. Use it as a reference for how a themed, interactive web experience can be put together with plain HTML, CSS, and JavaScript.
 
----
-
 ## Highlights
 
 - **Pixel-art storefront** with a sap-green theme, custom pixel UI components, and responsive layouts.
@@ -28,8 +26,6 @@ This repository is a sample/demo built for the event. Use it as a reference for 
 - **A real ending** with a certificate, receipt, confetti, and the option to restart.
 - **Accessibility details**: semantic landmarks, focus trapping in dialogs, keyboard-friendly controls, reduced-motion support, and readable typography.
 
----
-
 ## Tech Stack
 
 - **HTML5** — single-page structure in `index.html`
@@ -37,8 +33,6 @@ This repository is a sample/demo built for the event. Use it as a reference for 
 - **Vanilla JavaScript** — state, dialogs, traps, quiz, and ending flow in `app.js`
 - No build step, no frameworks, no external JavaScript dependencies.
 - Fonts loaded from Google Fonts: **IBM Plex Sans**, **IBM Plex Mono**, and **Press Start 2P**.
-
----
 
 ## Getting Started
 
@@ -57,8 +51,6 @@ http://localhost:8000
 
 You can also open `index.html` directly in a browser, though serving it locally is recommended so all assets resolve consistently.
 
----
-
 ## How to Explore the Demo
 
 1. Land on the storefront and try the cookie banner / cookie preferences.
@@ -73,8 +65,6 @@ You can also open `index.html` directly in a browser, though serving it locally 
 7. Write at least 50 words explaining why you're leaving, then survive the last retention traps.
 8. Reach the ending and see your certificate.
 
----
-
 ## Project Structure
 
 ```text
@@ -88,16 +78,12 @@ UXpocalypse/
 └── README.md
 ```
 
----
-
 ## Credits
 
 - **Event:** Built as a sample project for **UXpocalypse** by **IIITV's Coding Club**.
 - **AI-assisted development:** Code, copy, and styling were created with help from an AI coding assistant — **DeepSeek V4.1 Flash** via **OpenCode**.
 - **Images & pixel art:** All illustrations in `assets/products/` and `assets/memes/` were AI-generated for this project. No third-party artwork or stock images are used. The small brand mark is an inline SVG.
 - **Fonts:** [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans), [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono), and [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) via Google Fonts.
-
----
 
 ## Notes
 
