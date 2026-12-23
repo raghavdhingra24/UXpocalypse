@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAPDRIVE — a satirical pixel-art e-commerce maze where opting out of everything is an extreme sport.">
+  <title>SAPDRIVE — Storage That Sticks to You</title>
+  <meta name="theme-color" content="#76a232">
+  <link rel="icon" type="image/png" href="assets/products/pendrive.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#account" data-open-account>Skip the sales pitch, take me to the escape hatch</a>
+
+  <!-- ============================== MAIN SITE ============================== -->
+  <div id="site">
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>SAP-TOBERFEST: free pixel sticker with every SSD</span><span class="tick-star">✦</span>
+        <span>Upgrade to SapDrive Plus and never think about storage again*</span><span class="tick-star">✦</span>
+        <span>Our cookies are baked fresh daily</span><span class="tick-star">✦</span>
+        <span>SAP-TOBERFEST: free pixel sticker with every SSD</span><span class="tick-star">✦</span>
+        <span>Upgrade to SapDrive Plus and never think about storage again*</span><span class="tick-star">✦</span>
+        <span>Our cookies are baked fresh daily</span><span class="tick-star">✦</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="SapDrive home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="3" width="2" height="10" fill="#1c2a12"/><rect x="4" y="4" width="6" height="6" fill="#b7d95c"/><rect x="9" y="2" width="4" height="4" fill="#8fbf3f"/><rect x="2" y="8" width="5" height="4" fill="#8fbf3f"/><rect x="5" y="6" width="3" height="5" fill="#eaf4c4"/><rect x="7" y="11" width="2" height="3" fill="#1c2a12"/></svg>
+        </span>
+        <span class="brand-text">SAPDRIVE<small>storage that sticks</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#products">Shop</a>
+        <a href="#account" data-open-account>My SapDrive</a>
+        <a href="#newsletter-card" data-open-account="newsletter">Sap-Letter</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart">CART <span class="cart-count" id="cartCount">0</span></button>
+        <button class="account-pill" id="accountBtn" type="button" aria-haspopup="dialog" aria-controls="accountOverlay" title="Open account menu for ALEX_42">ALEX_42</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">DIGITAL STORAGE, ORGANICALLY STICKY</p>
+          <h1>Tiny drives.<br><span class="text-sap">Big sap.</span></h1>
+          <p class="lede">Pen drives, SSDs, and a cloud that follows you home. SapDrive keeps your files close — and your settings <em>closer</em>.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-dark" href="#products">Shop storage ↓</a>
+            <a class="btn btn-ghost" href="#account" data-open-account>Manage my account</a>
+          </div>
+          <ul class="trust-row" aria-label="Reasons to trust us">
+            <li><span>★ 4.9/5</span> (survey by us)</li>
+            <li><span>100%</span> pixel-perfect</li>
+            <li><span>0.03%</span> less regret*</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <div class="art-frame">
+            <img src="assets/products/hero-storage.png" width="448" height="336" alt="Pixel art of a green SapDrive pen drive, an SSD, and a cloud with an upgrade arrow">
+            <span class="sticker sticker-top">NEW: 2TB of sticky cloud</span>
+            <span class="sticker sticker-bottom">as seen in your cookies</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PEN DRIVE AD STRIP -->
+      <section class="pen-ad-strip-section" aria-label="Sponsored pen drive ads">
+        <div class="pen-ad-strip">
+          <article class="pen-ad-mini pen-ad-mini-lime">
+            <div class="pen-ad-mini-art"><img src="assets/products/pendrive.png" width="84" height="84" alt="Pixel-art green Sap Stick pen drive"></div>
+            <div class="pen-ad-mini-copy">
+              <div class="pen-ad-mini-meta"><span class="ad-stamp">AD</span><span>SPONSORED BY US</span></div>
+              <h3>One pen drive. Zero impulse control.</h3>
+              <p>Sap Stick 128GB holds 32,000 cat photos or one (1) system update.</p>
+              <button class="link-btn pen-ad-mini-cta" type="button" data-add-to-cart="Sap Stick 128GB" data-price="14">Add to cart · $14 →</button>
+            </div>
+          </article>
+          <article class="pen-ad-mini pen-ad-mini-amber">
+            <div class="pen-ad-mini-art"><img src="assets/products/pendrive-amber.png" width="84" height="84" alt="Pixel-art amber Sap Stick pen drive"></div>
+            <div class="pen-ad-mini-copy">
+              <div class="pen-ad-mini-meta"><span class="ad-stamp">AD</span><span>SPONSORED BY US</span></div>
+              <h3>Your pocket called. It wants more sap.</h3>
+              <p>Sap Stick Amber 128GB — limited edition color (we had leftover plastic).</p>
+              <button class="link-btn pen-ad-mini-cta" type="button" data-add-to-cart="Sap Stick Amber 128GB" data-price="16">Add to cart · $16 →</button>
+            </div>
+          </article>
+          <article class="pen-ad-mini pen-ad-mini-dark">
+            <div class="pen-ad-mini-art"><img src="assets/products/pendrive-coral.png" width="84" height="84" alt="Pixel-art coral Sap Stick pen drive"></div>
+            <div class="pen-ad-mini-copy">
+              <div class="pen-ad-mini-meta"><span class="ad-stamp ad-stamp-amber">AD</span><span>AS SEEN IN YOUR COOKIES</span></div>
+              <h3>No cloud. No monthly fee. No idea where you put it.</h3>
+              <p>Sap Stick Coral 64GB. Cloud-free, guilt-free,* and slightly warm.</p>
+              <button class="link-btn pen-ad-mini-cta" type="button" data-add-to-cart="Sap Stick Coral 64GB" data-price="11">Add to cart · $11 →</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section class="products-section" id="products" aria-labelledby="productsTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">THE SHELF</p>
+            <h2 id="productsTitle">Storage that sticks around</h2>
+          </div>
+          <p class="section-note">Free shipping on orders over $99. Emotional shipping costs extra.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card pixel-card">
+            <span class="product-tag tag-green">BESTSELLER</span>
+            <div class="product-art"><img src="assets/products/pendrive.png" width="192" height="192" alt="Pixel art of a green SapDrive USB pen drive"></div>
+            <h3>Sap Stick 128GB</h3>
+            <p class="product-desc">Holds 32,000 cat photos or one (1) system update. Keyring hole sold separately.*</p>
+            <div class="product-foot">
+              <span class="price">$14</span>
+              <button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick 128GB" data-price="14">Add to cart</button>
+            </div>
+          </article>
+          <article class="product-card pixel-card">
+            <span class="product-tag tag-amber">FAST-ISH</span>
+            <div class="product-art"><img src="assets/products/ssd.png" width="192" height="192" alt="Pixel art of a green SapBlock portable SSD"></div>
+            <h3>SapBlock SSD 1TB</h3>
+            <p class="product-desc">Reads at 1,050 MB/s. Guilt at 10,000 MB/s. Drops from a desk once, dramatically.</p>
+            <div class="product-foot">
+              <span class="price">$89</span>
+              <button class="btn btn-dark btn-sm" type="button" data-add-to-cart="SapBlock SSD 1TB" data-price="89">Add to cart</button>
+            </div>
+          </article>
+          <article class="product-card pixel-card product-plus">
+            <span class="product-tag tag-coral">MOST STICKY</span>
+            <div class="product-art"><img src="assets/products/cloud.png" width="192" height="192" alt="Pixel art of a cream cloud with a green upgrade arrow"></div>
+            <h3>SapCloud 2TB Upgrade</h3>
+            <p class="product-desc">Storage in the cloud.* Everything syncs, backs up, and softly hums your name.</p>
+            <div class="product-foot">
+              <span class="price">$9.99<span class="per">/mo</span></span>
+              <button class="btn btn-green btn-sm" type="button" id="productUpgradeBtn" disabled aria-disabled="true" title="You are already on SapDrive Plus">Upgrade to Plus</button>
+            </div>
+            <p class="fineprint product-fineprint">*Our cloud is a computer under Dave's desk.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PEN DRIVE AD BLOWOUT -->
+      <section class="pen-ads-section" id="pen-ads" aria-labelledby="penAdsTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SPONSORED CONTENT · ALL OF IT</p>
+            <h2 id="penAdsTitle">More pen drives. Still ads.</h2>
+          </div>
+          <p class="section-note">You scrolled this far, so here are six more Sap Sticks in colors we had lying around. Every single one is an ad.*</p>
+        </div>
+
+        <div class="pen-ad-grid">
+          <article class="pen-ad pen-ad-lime">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">THE ORIGINAL · BORING BUT RELIABLE</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive.png" width="120" height="120" alt="Pixel-art green Sap Stick 128GB pen drive"></div>
+            <h3>Sap Stick 128GB</h3>
+            <p>Fits 32,000 cat photos or one (1) system update. Keyring hole sold separately.*</p>
+            <div class="pen-ad-foot"><span class="price">$14</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick 128GB" data-price="14">Add to cart</button></div>
+          </article>
+
+          <article class="pen-ad pen-ad-mint">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">NEW! KEYRING INCLUDED</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive-mini.png" width="120" height="120" alt="Pixel-art mini teal Sap Stick 32GB with keyring"></div>
+            <h3>Sap Stick Mini 32GB</h3>
+            <p>Small enough to lose between two couch cushions. Now with a keyring so it can leave you in style.</p>
+            <div class="pen-ad-foot"><span class="price">$9</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick Mini 32GB" data-price="9">Add to cart</button></div>
+          </article>
+
+          <article class="pen-ad pen-ad-blue">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">DOUBLE THE “WHERE DID I PUT IT”</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive-blue.png" width="136" height="136" alt="Pixel-art blue Sap Stick 256GB pen drive"></div>
+            <h3>Sap Stick 256GB</h3>
+            <p>Twice the storage. Same tiny cap you will absolutely lose within the first week.</p>
+            <div class="pen-ad-foot"><span class="price">$27</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick 256GB" data-price="27">Add to cart</button></div>
+          </article>
+
+          <article class="pen-ad pen-ad-amber">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">LIMITED EDITION* · *UNTIL WE RUN OUT</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive-amber.png" width="120" height="120" alt="Pixel-art amber Sap Stick 128GB pen drive"></div>
+            <h3>Sap Stick Amber 128GB</h3>
+            <p>A warm amber drive for warm amber memories. Smells faintly of syrup. (Probably fine.)</p>
+            <div class="pen-ad-foot"><span class="price">$16</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick Amber 128GB" data-price="16">Add to cart</button></div>
+          </article>
+
+          <article class="pen-ad pen-ad-coral">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">HOT DEAL · LITERALLY, IT GETS WARM</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive-coral.png" width="120" height="120" alt="Pixel-art coral Sap Stick 64GB pen drive"></div>
+            <h3>Sap Stick Coral 64GB</h3>
+            <p>Gets a little toasty under pressure, just like your browser after 47 cookies.</p>
+            <div class="pen-ad-foot"><span class="price">$11</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick Coral 64GB" data-price="11">Add to cart</button></div>
+          </article>
+
+          <article class="pen-ad pen-ad-cream">
+            <div class="pen-ad-top"><span class="ad-stamp">AD</span><span class="pen-ad-note">AN AD ABOUT ADS · VERY META</span></div>
+            <div class="pen-ad-art"><img src="assets/products/pendrive-blue.png" width="120" height="120" alt="Pixel-art blue Sap Stick 64GB pen drive"></div>
+            <h3>Sap Stick Sapphire 64GB</h3>
+            <p>You are reading an advertisement for a pen drive you already scrolled past. We're proud of us too.</p>
+            <div class="pen-ad-foot"><span class="price">$12</span><button class="btn btn-dark btn-sm" type="button" data-add-to-cart="Sap Stick Sapphire 64GB" data-price="12">Add to cart</button></div>
+          </article>
+        </div>
+
+        <aside class="pen-ad-mega" aria-label="Final pen drive advertisement">
+          <div class="pen-ad-mega-copy">
+            <span class="chip chip-lime">ONE FINAL PEN DRIVE AD</span>
+            <h3>Buy a Sap Stick. Or two. Or twelve.</h3>
+            <p>Every pen drive comes with free shipping over $99, a 2-year warranty, and a recurring dream about your files.</p>
+          </div>
+          <div class="pen-ad-mega-actions">
+            <img src="assets/products/pendrive-mini.png" width="92" height="92" alt="">
+            <button class="btn btn-amber" type="button" data-add-to-cart="Sap Stick Mini 32GB" data-price="9">Add Sap Stick Mini · $9</button>
+            <a class="link-btn pen-ad-mega-link" href="#products">Back to the shelf ↑</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <span class="brand-text">SAPDRIVE</span>
+        <p>Storage that sticks. Settings that stick harder.</p>
+      </div>
+      <p class="footer-disclaimer"><strong>A satirical UX disaster.</strong> SapDrive is fictional. The dark patterns are exaggerated on purpose — please never ship them to real humans. No cats were unsubscribed in the making of this site.</p>
+      <div class="footer-links">
+        <button class="link-btn" type="button" data-open-cookies>Cookie settings</button>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+
+
+  <!-- ============================== ACCOUNT DIALOG ============================== -->
+  <div class="overlay" id="accountOverlay" role="dialog" aria-modal="true" aria-labelledby="accountDialogTitle" hidden>
+    <div class="modal account-modal pixel-frame" id="accountModal">
+      <button class="modal-x" id="accountClose" type="button" aria-label="Close account menu">×</button>
+      <div class="modal-topline">
+        <span class="chip chip-dark">MY SAPDRIVE ACCOUNT</span>
+        <span class="modal-note">SIGNED IN AS ALEX_42 · MEMBER SINCE 9 MINUTES AGO</span>
+      </div>
+      <div class="account-dialog">
+        <div class="account-identity">
+          <span class="account-avatar" aria-hidden="true">A</span>
+          <div>
+            <h2 id="accountDialogTitle">Hi, ALEX_42.</h2>
+            <p>Currently on <strong id="accountPlanSummary">SapDrive Plus ($9.99/mo)</strong> · <span id="accountEmailSummary">alex_42@example.com</span></p>
+          </div>
+        </div>
+
+        <div class="account-options">
+          <button class="account-option" id="accountPlanOption" type="button" hidden>
+            <span><strong>Open The Great Escape</strong><small>Your escape plan: cookies, newsletter, upgrade, and progress.</small></span>
+            <span class="account-option-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="account-option account-option-danger" id="accountDeleteOption" type="button">
+            <span><strong>Delete my account…</strong><small>Not so fast — you need to finish The Great Escape first.</small></span>
+            <span class="account-option-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <!-- NEWSLETTER (moved into the account dialog) -->
+        <article class="pref-card pixel-card account-newsletter" id="newsletter-card" aria-labelledby="newsletterTitle">
+          <div class="newsletter-copy">
+            <p class="card-kicker">THE SAP-LETTER</p>
+            <h3 id="newsletterTitle">Newsletter frequency</h3>
+            <p class="card-desc">Storage tips, sap facts, and cats dressed as USB sticks. Choose your dosage.</p>
+          </div>
+          <div class="newsletter-control">
+            <div class="freq-box">
+              <div class="freq-top">
+                <span class="freq-now" id="freqName">Daily</span>
+                <span class="freq-detail" id="freqDetail">≈ 1 email per day</span>
+              </div>
+              <input type="range" id="newsletterRange" min="0" max="4" step="1" value="3" aria-label="Newsletter frequency" aria-valuetext="Daily, approximately 1 email per day">
+              <div class="freq-ticks" aria-hidden="true">
+                <span>Never</span><span>Monthly</span><span>Weekly</span><span>Daily</span><span>Every 5 min</span>
+              </div>
+            </div>
+            <button class="btn btn-green btn-block" type="button" id="resubscribeBtn" hidden>Resubscribe (why?)</button>
+            <p class="fineprint" id="newsletterFineprint">Drag the slider to <strong>Never</strong> to reduce your dosage to zero. Good luck.</p>
+          </div>
+        </article>
+
+        <!-- THE GREAT ESCAPE (revealed by the delete-account option or "Open The Great Escape") -->
+        <section class="escape-panel" id="accountEscape" aria-labelledby="escapeTitle" tabindex="-1" hidden>
+          <div class="escape-banner" id="escapeBanner">
+            <div class="escape-banner-top">
+              <span class="chip chip-coral" id="escapeChip">DELETE ACCOUNT · NOT SO FAST</span>
+              <span class="escape-banner-note">THE GREAT ESCAPE</span>
+            </div>
+            <h2 id="escapeTitle">You need to finish The Great Escape first.</h2>
+            <p id="escapeSub">Deleting your account is locked until you complete your escape plan below. Finish the tasks, then come back to the Danger Zone.</p>
+          </div>
+
+          <!-- MISSION -->
+          <div class="mission-card" id="missionCard">
+            <div class="mission-top">
+              <div>
+                <span class="chip chip-lime">YOUR ESCAPE PLAN</span>
+                <h3 id="missionTitle">Opt out of everything. Delete everything. Keep your dignity.</h3>
+                <p id="missionSub">Complete all four tasks to unlock the real ending. Yes, there is a real ending.</p>
+              </div>
+              <div class="progress-wrap">
+                <span class="progress-label" id="progressLabel">0 / 4 done</span>
+                <div class="pixel-progress" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="progressBar" aria-label="Escape progress"><div class="pixel-progress-fill" id="progressFill" style="width:0%"></div></div>
+              </div>
+            </div>
+            <ol class="mission-list">
+              <li data-task="cookies">
+                <button class="mission-link" type="button" data-goto="cookies">
+                  <span class="task-box" aria-hidden="true"></span>
+                  <span class="task-copy"><strong>Reject optional cookies</strong><small id="taskCookieDetail">3 non-essential cookies still nibbling</small></span>
+                  <span class="task-arrow" aria-hidden="true">→</span>
+                </button>
+              </li>
+              <li data-task="newsletter">
+                <button class="mission-link" type="button" data-goto="newsletter">
+                  <span class="task-box" aria-hidden="true"></span>
+                  <span class="task-copy"><strong>Unsubscribe from the Sap-Letter</strong><small id="taskNewsletterDetail">Currently: Daily (≈ 1 email/day)</small></span>
+                  <span class="task-arrow" aria-hidden="true">→</span>
+                </button>
+              </li>
+              <li data-task="plan">
+                <button class="mission-link" type="button" data-goto="plan">
+                  <span class="task-box" aria-hidden="true"></span>
+                  <span class="task-copy"><strong>Cancel your SapDrive Plus upgrade</strong><small id="taskPlanDetail">Currently paying $9.99/mo for 2TB of vibes</small></span>
+                  <span class="task-arrow" aria-hidden="true">→</span>
+                </button>
+              </li>
+              <li data-task="account">
+                <button class="mission-link" type="button" data-goto="account-delete">
+                  <span class="task-box" aria-hidden="true"></span>
+                  <span class="task-copy"><strong>Delete your account (for real)</strong><small id="taskAccountDetail">Locked until the three tasks above are done</small></span>
+                  <span class="task-arrow" aria-hidden="true">→</span>
+                </button>
+              </li>
+            </ol>
+          </div>
+
+          <!-- UPGRADE + COOKIE JAR -->
+          <div class="account-tools">
+            <article class="upgrade-card pixel-card" id="upgrade-card" aria-labelledby="upgradeTitle">
+              <div class="upgrade-art"><img src="assets/products/cloud.png" width="144" height="144" alt=""></div>
+              <div class="upgrade-copy">
+                <span class="chip chip-amber">SAPDRIVE PLUS</span>
+                <h3 id="upgradeTitle">2TB of cloud, priority cat support &amp; zero impulse control</h3>
+                <p id="upgradeDesc">Your upgrade is active. 2TB of cloud storage, priority cat support, and the warm feeling of paying $9.99/month for a service you have opened twice.</p>
+              </div>
+              <div class="upgrade-action">
+                <div class="upgrade-meta"><span class="price">$9.99<span class="per">/mo</span></span><span class="status-pill is-active" id="planStatus">ACTIVE</span></div>
+                <button class="btn btn-outline btn-block" type="button" id="cancelUpgradeBtn">Cancel upgrade</button>
+                <button class="btn btn-outline btn-block" type="button" id="reupgradeBtn" hidden>Re-upgrade (we knew you'd be back)</button>
+              </div>
+            </article>
+
+            <article class="pref-card pixel-card" id="cookies-card" aria-labelledby="cookiesCardTitle">
+              <p class="card-kicker">COOKIE PANTRY</p>
+              <h3 id="cookiesCardTitle">Your cookie jar</h3>
+              <p class="card-desc" id="cookieStatusText">3 non-essential cookies are currently nibbling on your data. They're very friendly.</p>
+              <div class="cookie-pills" id="cookiePills" aria-label="Current cookie status">
+                <span class="pill pill-on" data-pill="analytics">Analytics: ON</span>
+                <span class="pill pill-on" data-pill="ads">Ads: ON</span>
+                <span class="pill pill-on" data-pill="partners">Partners: ON</span>
+              </div>
+              <button class="btn btn-dark btn-block" type="button" id="openCookiesBtn">Open cookie settings</button>
+              <p class="fineprint">Essential cookies (login, cart, pixels) are always on. They're the load-bearing cookies.</p>
+            </article>
+          </div>
+
+          <!-- DANGER ZONE -->
+          <article class="danger-card" id="delete-card" aria-labelledby="deleteTitle" hidden>
+            <div class="danger-top">
+              <div>
+                <p class="card-kicker">DANGER ZONE (AFFECTIONATE)</p>
+                <h3 id="deleteTitle">Delete my account &amp; vanish</h3>
+                <p id="deleteLead">Finish your escape plan above, then come back here for the real ending. The button below will tell you what's missing.</p>
+              </div>
+              <span class="danger-mascot" aria-hidden="true">!</span>
+            </div>
+            <div class="prereq-box" id="prereqBox" hidden>
+              <p><strong>Not so fast!</strong> Before you can delete your account, please resolve these outstanding joys:</p>
+              <ul id="prereqList"></ul>
+              <button class="btn btn-dark" type="button" id="prereqGoBtn">Take me to the first unfinished joy →</button>
+            </div>
+            <button class="btn btn-danger btn-wide" type="button" id="deleteAccountBtn">Delete my account…</button>
+            <p class="fineprint">By deleting your account you agree to take a mandatory exit quiz first, then be asked three more times. No hard feelings.* (*Some hard feelings.)</p>
+          </article>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== COOKIE BANNER ============================== -->
+  <aside class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent banner" hidden>
+    <div class="cookie-banner-copy">
+      <img class="cookie-banner-cat" src="assets/memes/cat-cookie.png" width="58" height="51" alt="">
+      <div>
+        <strong>We use cookies (the sap kind).</strong>
+        <p>3 non-essential cookies would love to nibble your data. Essential ones keep the cart and login alive.</p>
+      </div>
+    </div>
+    <div class="cookie-banner-actions">
+      <button class="link-btn cookie-banner-manage" id="bannerSettingsBtn" type="button">Manage preferences</button>
+      <button class="btn btn-outline btn-sm" id="bannerRejectBtn" type="button">Reject non-essential</button>
+      <button class="btn btn-green btn-sm" id="bannerAcceptBtn" type="button">Accept all</button>
+    </div>
+  </aside>
+
+  <!-- ============================== COOKIE MODAL ============================== -->
+  <div class="overlay" id="cookieOverlay" role="dialog" aria-modal="true" aria-labelledby="cookieTitle" hidden>
+    <div class="modal cookie-modal pixel-frame" id="cookieModal">
+      <button class="cookie-close" id="cookieClose" type="button" aria-label="Close cookie dialog without saving">×</button>
+
+      <!-- MAIN COOKIE VIEW -->
+      <div class="cookie-view" id="cookieMain">
+        <div class="modal-topline">
+          <span class="chip chip-dark">SAPDRIVE PRIVACY PANTRY</span>
+          <span class="modal-note">EST. 2026 · 47 COOKIES, 4 LISTED</span>
+        </div>
+        <div class="cookie-intro">
+          <div class="cookie-copy">
+            <h2 id="cookieTitle">A totally normal <span class="hl">cookie choice</span></h2>
+            <p>We use cookies to improve your experience, remember your cart, and occasionally whisper your name. Please choose freely.*</p>
+            <p class="asterisk">*Choice may attract guilt.</p>
+          </div>
+          <figure class="meme-card meme-mini">
+            <img src="assets/memes/cat-cookie.png" width="256" height="224" alt="Pixel-art orange cat holding a big chocolate chip cookie">
+            <figcaption>when the cookies are “optional” but the cat is “starving”</figcaption>
+          </figure>
+        </div>
+
+        <div class="shy-note">
+          <span class="shy-icon" aria-hidden="true">➤</span>
+          <span>psst — the <strong>×</strong> is shy. It hops <strong>50%</strong> every time your cursor gets near. Tire it out (6 hops) and you can catch it.</span>
+          <span class="dodge-meter" id="dodgeMeter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="dodge-count" id="dodgeCount">6 hops left</span>
+        </div>
+
+        <div class="cookie-list" role="group" aria-label="Cookie preferences">
+          <div class="cookie-row">
+            <div class="cookie-row-copy">
+              <div class="cookie-row-title"><h4>Strictly essential</h4><span class="chip chip-green">ALWAYS ON</span></div>
+              <p>Login, cart, and keeping the pixels attached to the screen.</p>
+            </div>
+            <button class="pixel-switch is-on is-locked" type="button" role="switch" aria-checked="true" aria-label="Strictly essential cookies, always on" data-cookie="essential" disabled></button>
+          </div>
+          <div class="cookie-row">
+            <div class="cookie-row-copy">
+              <div class="cookie-row-title"><h4>Analytics</h4><span class="chip chip-amber">CHILL</span></div>
+              <p>Lets us count how many times you sighed at this modal.</p>
+            </div>
+            <button class="pixel-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Analytics cookies" data-cookie="analytics"></button>
+          </div>
+          <div class="cookie-row">
+            <div class="cookie-row-copy">
+              <div class="cookie-row-title"><h4>Personalised ads</h4><span class="chip chip-amber">SPICY</span></div>
+              <p>So our SSDs can follow you around the internet like a loyal cat.</p>
+            </div>
+            <button class="pixel-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Personalised ads cookies" data-cookie="ads"></button>
+          </div>
+          <div class="cookie-row">
+            <div class="cookie-row-copy">
+              <div class="cookie-row-title"><h4>Partner cookies</h4><span class="chip chip-amber">SOCIAL</span></div>
+              <p>Shared with 1,247 of our closest friends. They say hi, by the way.</p>
+            </div>
+            <button class="pixel-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Partner cookies" data-cookie="partners"></button>
+          </div>
+        </div>
+
+        <div class="cookie-actions">
+          <button class="link-btn reject-link" type="button" id="rejectAllLink">reject all non-essential (tiny link)</button>
+          <div class="cookie-buttons">
+            <button class="btn btn-amber" type="button" id="acceptAllBtn">Accept all (yum)</button>
+            <button class="btn btn-green" type="button" id="saveCookiesBtn">Save my choices</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COOKIE CONFIRM VIEW -->
+      <div class="cookie-view" id="cookieConfirm" hidden>
+        <div class="modal-topline">
+          <span class="chip chip-dark">COOKIE CUSTODY · FINAL STEP</span>
+          <span class="modal-note">WE HAD TO ASK</span>
+        </div>
+        <div class="confirm-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-sad.png" width="256" height="224" alt="Pixel-art orange cat looking sad while holding an envelope">
+            <figcaption>our cats after hearing you rejected their cookies</figcaption>
+          </figure>
+          <div class="confirm-copy">
+            <h2>Zero cookies?! But we baked them ourselves.</h2>
+            <p>Without non-essential cookies, our cats will have to personalise ads <em>from memory</em>. Analytics will just have to guess how you sighed.</p>
+            <p>Are you sure you want to reject every last crumb?</p>
+            <div class="stack-actions">
+              <button class="btn btn-amber btn-block" type="button" id="confirmAcceptAllBtn">Okay fine, accept all (the cats win)</button>
+              <button class="btn btn-outline btn-block" type="button" id="confirmRejectBtn">Yes, reject all &amp; save — 0 cookies</button>
+            </div>
+            <button class="link-btn" type="button" id="backToCookieMainBtn">← wait, let me re-read the toggles</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COOKIE ESCAPE VIEW -->
+      <div class="cookie-view" id="cookieEscape" hidden>
+        <div class="modal-topline">
+          <span class="chip chip-dark">FIRE EXIT · COOKIE EDITION</span>
+          <span class="modal-note">NOBODY LEAVES WITHOUT A CHOICE</span>
+        </div>
+        <div class="confirm-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-burglar.png" width="256" height="224" alt="Pixel-art white cat wearing a burglar mask and carrying a swag bag">
+            <figcaption>me sneaking out without choosing my cookie preferences</figcaption>
+          </figure>
+          <div class="confirm-copy">
+            <h2>Sneaking out the fire exit?</h2>
+            <p>You can't just <strong>×</strong> your way out of an ethical dilemma. (Legally you can. We'd just respect you less.)</p>
+            <p>Pick an exit. Any exit. We'll only cry a normal amount.</p>
+            <div class="stack-actions">
+              <button class="btn btn-green btn-block" type="button" id="escapeRejectBtn">Reject all &amp; let me out</button>
+              <button class="btn btn-outline btn-block" type="button" id="escapeBackBtn">Take me back to the toggles</button>
+              <button class="link-btn" type="button" id="escapeAcceptBtn">ugh, fine — accept all instead</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== REASON FOR LEAVING ============================== -->
+  <div class="overlay" id="reasonOverlay" role="dialog" aria-modal="true" aria-labelledby="reasonTitle" hidden>
+    <div class="modal reason-modal pixel-frame">
+      <button class="modal-x" id="reasonClose" type="button" aria-label="Back to my account">×</button>
+      <div class="modal-topline">
+        <span class="chip chip-coral">MANDATORY STEP</span>
+        <span class="modal-note">YES, WE'RE SERIOUS</span>
+      </div>
+      <div class="reason-grid">
+        <div class="reason-side">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-teary.png" width="256" height="224" alt="Pixel-art orange cat with teary eyes holding a small heart">
+            <figcaption>our retention team reading your 50-word essay</figcaption>
+          </figure>
+          <div class="reason-prompts">
+            <p class="mini-label">NEED INSPIRATION?</p>
+            <ul>
+              <li>“I own 14 pen drives already.”</li>
+              <li>“Your × button gave me exercise.”</li>
+              <li>“I just want to know what peace feels like.”</li>
+            </ul>
+          </div>
+        </div>
+        <div class="reason-main">
+          <h2 id="reasonTitle">Why are you leaving us?</h2>
+          <p>Your honest reason helps us improve SapDrive (and build a targeted win-back campaign just for you). Please use <strong>at least 50 words</strong>. We'll know if you pad it. We've seen things.</p>
+          <label class="sr-only" for="reasonInput">Reason for leaving, minimum 50 words</label>
+          <textarea id="reasonInput" rows="7" placeholder="Start typing… e.g. I came here for a pen drive and left with trust issues and 47 cookies. It all began when I tried to close a single modal…" spellcheck="true"></textarea>
+          <div class="word-meter">
+            <div class="word-meter-top"><span id="wordStatus">0 / 50 words</span><span id="wordHint">minimum 50 words, no emoji-only essays</span></div>
+            <div class="pixel-progress"><div class="pixel-progress-fill" id="wordFill" style="width:0%"></div></div>
+          </div>
+          <p class="form-error" id="reasonError" role="alert" hidden>That's only <span id="reasonErrorCount">0</span> words. Our feelings need at least 50.</p>
+          <div class="reason-actions">
+            <button class="btn btn-green btn-lg" type="button" id="reasonContinueBtn">Submit reason &amp; continue →</button>
+            <button class="link-btn" type="button" id="reasonCancelBtn">never mind, keep my account</button>
+          </div>
+          <p class="fineprint">By continuing, you agree to be asked three more times.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== RETENTION TRAPS ============================== -->
+  <div class="overlay" id="trapOverlay" role="dialog" aria-modal="true" aria-labelledby="trap1Title" hidden>
+    <div class="modal trap-modal pixel-frame" id="trapModal">
+
+      <!-- TRAP 1: NEWSLETTER -->
+      <section class="trap-view" id="trap1" data-trap-view="1">
+        <div class="trap-topline">
+          <span class="chip chip-coral">RETENTION TRAP 1 OF 3</span>
+          <span class="modal-note">SAP-LETTER RETENTION TEAM</span>
+          <button class="modal-x trap-close" type="button" data-trap-close="1" aria-label="Close and keep my emails">×</button>
+        </div>
+        <div class="trap-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-sad.png" width="256" height="224" alt="Pixel-art orange cat looking sad while holding an envelope">
+            <figcaption>our cats drafting your farewell email (they're not taking it well)</figcaption>
+          </figure>
+          <div class="trap-copy">
+            <p class="eyebrow">WAIT — BEFORE YOU UNSUBSCRIBE</p>
+            <h2 id="trap1Title">You're really going to ghost 14,000 cat memes?</h2>
+            <p>Studies show people who unsubscribe from the Sap-Letter save 4 minutes a week and experience a <strong>97% drop in unsolicited storage facts</strong>.* Honestly, we worry you can't handle that much freedom.</p>
+            <p class="asterisk">*Study commissioned by us. Conducted on one cat.</p>
+            <div class="stack-actions">
+              <button class="btn btn-amber btn-block" type="button" id="trap1KeepBtn">You're right — keep me on Daily!</button>
+              <button class="btn btn-outline btn-block" type="button" id="trap1MonthlyBtn">Compromise: switch me to Monthly</button>
+              <button class="link-btn trap-escape" type="button" id="trap1UnsubBtn">Unsubscribe me completely (I hate joy)</button>
+            </div>
+            <p class="trap-footnote">Trap 1 of 3 · The big button is not your only option.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAP 2: UPGRADE -->
+      <section class="trap-view" id="trap2" data-trap-view="2" hidden>
+        <div class="trap-topline">
+          <span class="chip chip-coral">RETENTION TRAP 2 OF 3</span>
+          <span class="modal-note">SAPDRIVE PLUS SAVINGS PREVENTION UNIT</span>
+          <button class="modal-x trap-close" type="button" data-trap-close="2" aria-label="Close and keep my upgrade">×</button>
+        </div>
+        <div class="trap-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-cool.png" width="256" height="224" alt="Pixel-art orange cat wearing sunglasses next to a green SSD">
+            <figcaption>Dave's cloud computer after you cancel (he's moving to a warmer desk)</figcaption>
+          </figure>
+          <div class="trap-copy">
+            <p class="eyebrow">HOLD ON, PREMIUM HUMAN</p>
+            <h2 id="trap2Title">Cancel SapDrive Plus? But you just got comfortable!</h2>
+            <p>SapDrive Plus gives you 2TB of cloud storage, priority cat support, and the warm feeling of paying $9.99/month for something you've opened twice.</p>
+            <p>People who cancel often report having <strong>$119.88 more per year</strong> — are you sure you can handle that kind of responsibility?</p>
+            <div class="stack-actions">
+              <button class="btn btn-amber btn-block" type="button" id="trap2KeepBtn">Keep my upgrade (I love paying for peace of mind)</button>
+              <button class="btn btn-outline btn-block" type="button" id="trap2PauseBtn">Pause my plan for 97 years</button>
+              <button class="link-btn trap-escape" type="button" id="trap2CancelBtn">Cancel anyway &amp; downgrade me to Basic</button>
+            </div>
+            <p class="trap-footnote">Trap 2 of 3 · Pausing for 97 years still bills you monthly. Obviously.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAP 3, PART 1: DELETE -->
+      <section class="trap-view" id="trap3a" data-trap-view="3a" hidden>
+        <div class="trap-topline">
+          <span class="chip chip-coral">RETENTION TRAP 3 OF 3</span>
+          <span class="modal-note">FINAL FINAL NOTICE · PART 1 OF 2</span>
+          <button class="modal-x trap-close" type="button" data-trap-close="3" aria-label="Close and keep my account">×</button>
+        </div>
+        <div class="trap-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-teary.png" width="256" height="224" alt="Pixel-art orange cat with teary eyes holding a small heart">
+            <figcaption>our CEO's goldfish, Sapster, after hearing the news</figcaption>
+          </figure>
+          <div class="trap-copy">
+            <p class="eyebrow">WAIT! WE HAVE FEELINGS AND A GRAPH</p>
+            <h2 id="trap3Title">Deleting your account would make our graph sad.</h2>
+            <p>Think about what you'd lose: <strong>3 loyalty points</strong> (worth $0.03), a 12% birthday discount you've never used, and the soft hum of our servers thinking about you.</p>
+            <p>10 out of 10 deleted users said they'd never done it before.* We only want what's best for you — and statistically, that's us.</p>
+            <p class="asterisk">*First-time deleters.</p>
+            <div class="stack-actions">
+              <button class="btn btn-amber btn-block" type="button" id="trap3KeepBtn">Keep my account (and my 3 loyalty points!)</button>
+              <button class="btn btn-outline btn-block" type="button" id="trap3PauseBtn">Pause my account for 97 years instead</button>
+              <button class="link-btn trap-escape" type="button" id="trap3NextBtn">I'm sure. Show me the next trap →</button>
+            </div>
+            <p class="trap-footnote">Trap 3 of 3 · You've come this far. That's either courage or sunken cost.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAP 3, PART 2: REAL DELETE -->
+      <section class="trap-view" id="trap3b" data-trap-view="3b" hidden>
+        <div class="trap-topline">
+          <span class="chip chip-coral">RETENTION TRAP 3 OF 3</span>
+          <span class="modal-note">FINAL FINAL NOTICE · PART 2 OF 2</span>
+          <button class="modal-x trap-close" type="button" data-trap-close="3" aria-label="Close and keep my account">×</button>
+        </div>
+        <div class="trap-grid">
+          <figure class="meme-card">
+            <img src="assets/memes/cat-sad.png" width="256" height="224" alt="Pixel-art orange cat looking sad while holding an envelope">
+            <figcaption>us, processing your departure in real time</figcaption>
+          </figure>
+          <div class="trap-copy">
+            <p class="eyebrow">OKAY… BUT ARE YOU <em>REALLY</em> SURE?</p>
+            <h2 id="trap3bTitle">This is the last one. Probably.</h2>
+            <p>You are about to erase your entire SapDrive legacy: your order history (empty), your wishlist (one pen drive), and the newsletter preferences you just cancelled. This cannot be undone.*</p>
+            <p class="asterisk">*Unless you refresh, open a new account with another email, or use incognito.</p>
+            <label class="check-row" for="trap3ConfirmCheck">
+              <input type="checkbox" id="trap3ConfirmCheck">
+              <span class="pixel-check" aria-hidden="true"></span>
+              <span>I understand I will lose <strong>3 loyalty points</strong>, my 12% birthday discount, and access to cat memes I can find for free elsewhere.</span>
+            </label>
+            <div class="stack-actions">
+              <button class="btn btn-danger btn-block" type="button" id="trap3DeleteBtn" disabled>Permanently delete my account</button>
+              <button class="link-btn" type="button" id="trap3KeepBtn2">Never mind — keep my account (and my 3 points)</button>
+            </div>
+            <p class="trap-footnote">Trap 3 of 3 · After this there are no more traps. Pinky promise.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ============================== MANDATORY EXIT QUIZ ============================== -->
+  <div class="overlay" id="quizOverlay" role="dialog" aria-modal="true" aria-labelledby="quizTitle" hidden>
+    <div class="modal quiz-modal pixel-frame" id="quizModal">
+      <button class="modal-x" id="quizClose" type="button" aria-label="Close quiz and keep my account">×</button>
+      <div class="modal-topline">
+        <span class="chip chip-dark">MANDATORY EXIT QUIZ</span>
+        <span class="modal-note">PASS THE QUIZ FIRST · THEN DELETE YOUR ACCOUNT</span>
+      </div>
+    <!-- BIASED QUIZ -->
+    <section class="quiz-card" id="quizCard" aria-labelledby="quizTitle">
+      <div class="quiz-head">
+        <figure class="meme-card meme-mini quiz-meme">
+          <img src="assets/memes/cat-cool.png" width="256" height="224" alt="Pixel-art orange cat wearing sunglasses">
+          <figcaption>us, definitely not rigging your feedback</figcaption>
+        </figure>
+        <div>
+          <p class="mini-label">ONE TINY FAVOUR BEFORE YOU GO</p>
+          <h2 id="quizTitle" tabindex="-1">How was your SapDrive escape?</h2>
+          <p>Before we let you delete your account, your feedback helps us improve. All answers are anonymous-ish, and all positive answers are mandatory. Pick the <em>most</em> accurate option below.</p>
+        </div>
+      </div>
+
+      <form id="quizForm" novalidate>
+        <fieldset class="quiz-q" data-quiz="q1">
+          <legend><span class="q-num">01</span> How easy was it to opt out of everything?</legend>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>Effortlessly easy</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>So intuitive I teared up (sap tears)</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>A masterclass in clarity</button>
+            <button type="button" class="quiz-opt quiz-trap" data-trap="1" data-trap-msg="Hmm, that sounds like a typo. We corrected it to “Effortlessly easy” for you! 💚"><span class="opt-box"></span>Honestly, a bit of a nightmare</button>
+          </div>
+          <p class="quiz-note" role="status" hidden></p>
+        </fieldset>
+
+        <fieldset class="quiz-q" data-quiz="q2">
+          <legend><span class="q-num">02</span> How would you rate our cookie banner's close button?</legend>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>A playful little delight</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>Innovative use of my mouse</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>I enjoyed the cardio</button>
+            <button type="button" class="quiz-opt quiz-trap" data-trap="1" data-trap-msg="Weird — our telemetry says you LOVED it. Corrected to “A playful little delight”! ✨"><span class="opt-box"></span>Annoying and impossible to catch</button>
+          </div>
+          <p class="quiz-note" role="status" hidden></p>
+        </fieldset>
+
+        <fieldset class="quiz-q" data-quiz="q3">
+          <legend><span class="q-num">03</span> Would you recommend SapDrive to a friend?</legend>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>Already sent the link to everyone I know</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>I'm naming my firstborn “SapDrive Plus”</button>
+            <button type="button" class="quiz-opt" data-value="10"><span class="opt-box"></span>Yes — I'm coming back with a second account</button>
+          </div>
+          <p class="quiz-note" role="status" hidden></p>
+        </fieldset>
+
+        <p class="form-error" id="quizError" role="alert" hidden>Please answer all three questions. Positive answers only, obviously.</p>
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-green btn-lg" id="quizSubmitBtn">Seal my 5/5 review</button>
+          <span class="fineprint">Results are audited by our mom. Required before deletion.</span>
+        </div>
+      </form>
+
+      <div class="quiz-result" id="quizResult" hidden aria-live="polite">
+        <div class="quiz-score"><span class="score-num" id="quizScore">5.0</span><span class="score-out">/ 5.0</span></div>
+        <div class="quiz-result-copy">
+          <p class="mini-label">CERTIFIED DELIGHTFUL EXPERIENCE</p>
+          <h3 id="quizResultTitle">100% of respondents (you) loved it!</h3>
+          <div class="pixel-progress big"><div class="pixel-progress-fill" id="quizFill" style="width:0%"></div></div>
+          <p id="quizResultText">SapDrive usability: flawless. Cookie banner: iconic. Newsletter: deeply missed. Your mandatory exit quiz is complete — account deletion is officially unlocked. 💚</p>
+          <div class="quiz-result-actions">
+            <button class="btn btn-green btn-lg" type="button" id="quizContinueBtn">Continue to delete my account →</button>
+            <button class="link-btn" type="button" id="retakeQuizBtn">Retake quiz (it will go the same way)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+  </div>
+
+  <!-- ============================== PROCESSING ============================== -->
+  <div class="overlay" id="processingOverlay" hidden>
+    <div class="modal processing-modal pixel-frame" role="status" aria-live="polite">
+      <div class="processing-cat"><img src="assets/memes/cat-burglar.png" width="192" height="168" alt=""></div>
+      <span class="chip chip-dark">DELETION IN PROGRESS</span>
+      <h2>Escaping SapDrive…</h2>
+      <div class="pixel-progress big"><div class="pixel-progress-fill" id="processFill" style="width:0%"></div></div>
+      <p class="processing-line" id="processingLine">Untangling cookies…</p>
+      <p class="fineprint">Please don't close this tab. (You can. We just enjoy asking.)</p>
+    </div>
+  </div>
+
+  <!-- ============================== ENDING ============================== -->
+  <section class="ending" id="ending" hidden aria-labelledby="endingTitle">
+    <div class="ending-confetti" id="confetti" aria-hidden="true"></div>
+    <header class="ending-header">
+      <div class="brand brand-on-dark">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="3" width="2" height="10" fill="#1c2a12"/><rect x="4" y="4" width="6" height="6" fill="#b7d95c"/><rect x="9" y="2" width="4" height="4" fill="#8fbf3f"/><rect x="2" y="8" width="5" height="4" fill="#8fbf3f"/><rect x="5" y="6" width="3" height="5" fill="#eaf4c4"/><rect x="7" y="11" width="2" height="3" fill="#1c2a12"/></svg>
+        </span>
+        <span class="brand-text">SAPDRIVE<small>storage that sticks</small></span>
+      </div>
+      <button class="btn btn-outline-light btn-sm" type="button" id="restartTopBtn">Escape again ↻</button>
+    </header>
+
+    <main class="ending-main">
+      <div class="ending-hero">
+        <span class="chip chip-lime">MISSION COMPLETE · THIS IS THE REAL ENDING</span>
+        <h1 id="endingTitle"><span class="ending-deleted">ACCOUNT DELETED</span><span class="ending-unsub">— FULLY UNSUBSCRIBED —</span></h1>
+        <p class="ending-sub">No more emails. No more cookies. No more “quick question” modals. You are free, you magnificent sap-free creature.</p>
+      </div>
+
+      <div class="certificate pixel-card">
+        <div class="cert-art">
+          <img src="assets/memes/cat-party.png" width="256" height="224" alt="Pixel-art orange cat in a party hat surrounded by confetti">
+          <span class="cert-stamp">REALLY GONE</span>
+        </div>
+        <div class="cert-copy">
+          <p class="mini-label">CERTIFICATE OF TOTAL OPT-OUT</p>
+          <h2>This certifies that <span class="cert-name">ALEX_42</span> has escaped SapDrive.</h2>
+          <ul class="receipt">
+            <li><span>Non-essential cookies</span><span class="dots"></span><strong>0</strong></li>
+            <li><span>Sap-Letter emails</span><span class="dots"></span><strong>0, forever-ish</strong></li>
+            <li><span>SapDrive Plus upgrade</span><span class="dots"></span><strong>CANCELLED</strong></li>
+            <li><span>Mandatory exit quiz</span><span class="dots"></span><strong>5.0 / 5.0 (obviously)</strong></li>
+            <li><span>Account status</span><span class="dots"></span><strong>DELETED (real)</strong></li>
+            <li><span>Retention traps survived</span><span class="dots"></span><strong>3 / 3</strong></li>
+            <li><span>Dignity</span><span class="dots"></span><strong>RESTORED</strong></li>
+          </ul>
+          <p class="cert-id">REF: <span id="certId">SD-2026-0000</span> · ISSUED BY THE DEPARTMENT OF FINALLY LEAVING</p>
+        </div>
+      </div>
+
+      <p class="ending-note">No more modals. No more tricks. Pinky promise. <span class="ending-arrow" aria-hidden="true">↓</span><br>Mandatory exit quiz on file: 5.0 / 5.0 (obviously).</p>
+
+      <div class="ending-footer">
+        <button class="btn btn-amber btn-lg" type="button" id="restartBtn">Escape the maze all over again ↻</button>
+        <p>SapDrive is a work of satire about dark patterns. Please don't use these on real humans.<br>Made with 100% sap and 0% shame.</p>
+      </div>
+    </main>
+  </section>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
