@@ -1774,6 +1774,14 @@ body.has-cookie-banner .toast-stack { bottom: calc(var(--banner-h, 96px) + 16px)
 .account-newsletter .freq-box { margin-bottom: 14px; }
 .account-newsletter .fineprint { margin-top: 10px; }
 
+.account-upgrade {
+  margin-bottom: 22px;
+  padding: 22px 24px;
+  box-shadow: 6px 6px 0 var(--ink);
+  scroll-margin-top: 18px;
+}
+.account-upgrade .upgrade-copy h3 { font-size: 22px; }
+
 .escape-panel { scroll-margin-top: 16px; outline: none; }
 .escape-banner {
   padding: 20px 24px;
@@ -1801,37 +1809,11 @@ body.has-cookie-banner .toast-stack { bottom: calc(var(--banner-h, 96px) + 16px)
 .escape-banner p { margin: 0; max-width: 740px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.5; }
 
 .account-escape .mission-card,
-.account-escape .upgrade-card,
 .account-escape .pref-card,
 .account-escape .danger-card { scroll-margin-top: 18px; }
 .account-escape .mission-card { margin-bottom: 22px; }
 
-.account-tools {
-  display: grid;
-  grid-template-columns: 1.05fr .95fr;
-  gap: 22px;
-  align-items: stretch;
-}
-.account-tools .upgrade-card {
-  margin-bottom: 0;
-  padding: 20px;
-  gap: 16px;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  box-shadow: 6px 6px 0 var(--ink);
-}
-.account-tools .upgrade-art { width: 82px; height: 82px; }
-.account-tools .upgrade-art img { width: 68px; height: 68px; }
-.account-tools .upgrade-action {
-  grid-column: 1 / -1;
-  min-width: 0;
-  padding-left: 0;
-  padding-top: 14px;
-  border-left: 0;
-  border-top: 3px dashed rgba(28, 42, 18, .26);
-}
-.account-tools .upgrade-copy h3 { font-size: 21px; }
-.account-tools .upgrade-copy p { font-size: 14.5px; }
+.account-tools { display: block; }
 .account-tools #cookies-card {
   margin: 0;
   padding: 20px 20px 18px;
@@ -1850,7 +1832,6 @@ body.has-cookie-banner .toast-stack { bottom: calc(var(--banner-h, 96px) + 16px)
   .pen-ad-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 860px) {
-  .account-tools { grid-template-columns: 1fr; }
   .account-newsletter { grid-template-columns: 1fr; gap: 16px; }
 }
 @media (max-width: 720px) {
@@ -1871,10 +1852,10 @@ body.has-cookie-banner .toast-stack { bottom: calc(var(--banner-h, 96px) + 16px)
   .account-options { grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
   .account-newsletter { padding: 18px 16px 16px; }
   .account-newsletter h3 { font-size: 23px; }
+  .account-upgrade { padding: 18px 16px 16px; }
   .escape-banner { padding: 16px; box-shadow: 5px 5px 0 var(--ink); }
   .escape-banner h2 { font-size: 23px; }
   .escape-banner p { font-size: 14.5px; }
-  .account-tools .upgrade-card { padding: 18px 16px; }
   .account-tools #cookies-card { padding: 18px 16px 16px; }
   .escape-panel .danger-card { margin-top: 20px; }
   .account-dialog .account-identity { margin-bottom: 16px; }

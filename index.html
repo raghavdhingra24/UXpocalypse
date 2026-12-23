@@ -289,6 +289,21 @@
           </div>
         </article>
 
+        <!-- SUBSCRIPTION STATUS (always visible in the account dialog) -->
+        <article class="upgrade-card account-upgrade pixel-card" id="upgrade-card" aria-labelledby="upgradeTitle">
+          <div class="upgrade-art"><img src="assets/products/cloud.png" width="144" height="144" alt=""></div>
+          <div class="upgrade-copy">
+            <span class="chip chip-amber">SAPDRIVE PLUS</span>
+            <h3 id="upgradeTitle">2TB of cloud, priority cat support &amp; zero impulse control</h3>
+            <p id="upgradeDesc">Your upgrade is active. 2TB of cloud storage, priority cat support, and the warm feeling of paying $9.99/month for a service you have opened twice.</p>
+          </div>
+          <div class="upgrade-action">
+            <div class="upgrade-meta"><span class="price">$9.99<span class="per">/mo</span></span><span class="status-pill is-active" id="planStatus">ACTIVE</span></div>
+            <button class="btn btn-outline btn-block" type="button" id="cancelUpgradeBtn">Cancel upgrade</button>
+            <button class="btn btn-outline btn-block" type="button" id="reupgradeBtn" hidden>Re-upgrade (we knew you'd be back)</button>
+          </div>
+        </article>
+
         <!-- THE GREAT ESCAPE (revealed by the delete-account option or "Open The Great Escape") -->
         <section class="escape-panel" id="accountEscape" aria-labelledby="escapeTitle" tabindex="-1" hidden>
           <div class="escape-banner" id="escapeBanner">
@@ -345,22 +360,8 @@
             </ol>
           </div>
 
-          <!-- UPGRADE + COOKIE JAR -->
+          <!-- COOKIE JAR -->
           <div class="account-tools">
-            <article class="upgrade-card pixel-card" id="upgrade-card" aria-labelledby="upgradeTitle">
-              <div class="upgrade-art"><img src="assets/products/cloud.png" width="144" height="144" alt=""></div>
-              <div class="upgrade-copy">
-                <span class="chip chip-amber">SAPDRIVE PLUS</span>
-                <h3 id="upgradeTitle">2TB of cloud, priority cat support &amp; zero impulse control</h3>
-                <p id="upgradeDesc">Your upgrade is active. 2TB of cloud storage, priority cat support, and the warm feeling of paying $9.99/month for a service you have opened twice.</p>
-              </div>
-              <div class="upgrade-action">
-                <div class="upgrade-meta"><span class="price">$9.99<span class="per">/mo</span></span><span class="status-pill is-active" id="planStatus">ACTIVE</span></div>
-                <button class="btn btn-outline btn-block" type="button" id="cancelUpgradeBtn">Cancel upgrade</button>
-                <button class="btn btn-outline btn-block" type="button" id="reupgradeBtn" hidden>Re-upgrade (we knew you'd be back)</button>
-              </div>
-            </article>
-
             <article class="pref-card pixel-card" id="cookies-card" aria-labelledby="cookiesCardTitle">
               <p class="card-kicker">COOKIE PANTRY</p>
               <h3 id="cookiesCardTitle">Your cookie jar</h3>
